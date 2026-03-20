@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(1, 1, 53);
+}
+nav{
+        background-color: rgb(1, 1, 53);
+
+}
+nav:hover{
+       color:rgb(208, 104, 104);
+
+}
+nav a:hover{
+           color:rgb(208, 104, 104);
+
+}
+.bike{
+    width: 550px;
+    transition: all 3s;
+}
+.bike:hover{
+    width: 650px;
+    cursor: pointer;
+    transform:scale(1.0) ;
+}
+.full{
+    position: relative;
+    top: -100px;
+}
+.headi{
+    position: relative;
+    left: 500px;
+    
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+}
+.des{
+    position: relative;
+    top: -100px;
+}
+.haya{
+    width: 650px;
+    transition: all 3s;
+    
+}
+.haya:hover{
+    width: 750px;
+    cursor: pointer;
+    transform: scale(1.0);
+}
+.don{
+    position: relative;
+    top: -100px;
+}
+.rel{
+    position: relative;
+    top: -240px;
+}
